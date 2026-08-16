@@ -90,4 +90,4 @@ After editing the files:
 # 🚀 You are Ready to Code!
 
 Your editor is now ready for contributing to **Narayana News**. 🎉  
-                                                 ~Everlinbr
+                                                 **`~Everlinbr`**
