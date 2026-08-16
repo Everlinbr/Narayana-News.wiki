@@ -5,14 +5,14 @@ This guide will help you set up the project, understand the workflow, and start 
 
 ## 📌 Contents
 
-- 🛠️ [Requirements](https://github.com/Everlinbr/Narayana-News/wiki/_new#%EF%B8%8F-1-requirements)
-    - [💾 Download ZIP](https://github.com/Everlinbr/Narayana-News/wiki/_new#download-zip)
-    - [👾 Using Git](https://github.com/Everlinbr/Narayana-News/wiki/_new#using-git)
-- 📥 [Clone the Repository](https://github.com/Everlinbr/Narayana-News/wiki/_new#-2-clone-the-repository)
-- 📂 [Open the Project](https://github.com/Everlinbr/Narayana-News/wiki/_new#-3-open-the-project)
-- 🌐 [Running the Website](https://github.com/Everlinbr/Narayana-News/wiki/_new#-4-running-the-website)
-- ✏️ [Making Changes](https://github.com/Everlinbr/Narayana-News/wiki/_new#%EF%B8%8F-5-making-changes)
-- 📜 [Contribution Rules](https://github.com/Everlinbr/Narayana-News/wiki/_new#-6-contribution-rules)
+- 🛠️ [Requirements](https://github.com/Everlinbr/Narayana-News/wiki/#%EF%B8%8F-1-requirements)
+    - [💾 Download ZIP](https://github.com/Everlinbr/Narayana-News/wiki/#download-zip)
+    - [👾 Using Git](https://github.com/Everlinbr/Narayana-News/wiki/#using-git)
+- 📥 [Clone the Repository](https://github.com/Everlinbr/Narayana-News/wiki/#-2-clone-the-repository)
+- 📂 [Open the Project](https://github.com/Everlinbr/Narayana-News/wiki/#-3-open-the-project)
+- 🌐 [Running the Website](https://github.com/Everlinbr/Narayana-News/wiki/#-4-running-the-website)
+- ✏️ [Making Changes](https://github.com/Everlinbr/Narayana-News/wiki/#%EF%B8%8F-5-making-changes)
+- 📜 [Contribution Rules](https://github.com/Everlinbr/Narayana-News/wiki/#-6-contribution-rules)
 
 ---
 
