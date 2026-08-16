@@ -5,8 +5,9 @@ This guide will help you set up the project, understand the workflow, and start 
 
 ## 📌 Contents
 
-- 🛠️ [Requirements]()
-    - [💾 Download ZIP]()
+- 🛠️ [Requirements](https://github.com/Everlinbr/Narayana-News/wiki/Getting-Started#%EF%B8%8F-1-requirements)
+- 📥 [Clone the Repository](https://github.com/Everlinbr/Narayana-News/wiki/Getting-Started#-2-clone-the-repository)
+    - [💾 Download ZIP](https://github.com/Everlinbr/Narayana-News/wiki/Getting-Started#-download-zip)
     - [👾 Using Git](https://github.com/Everlinbr/Narayana-News/wiki/Getting-Started#-using-git)
 - 📥 [Clone the Repository]()
 - 📂 [Open the Project](https://github.com/Everlinbr/Narayana-News/wiki/Getting-Started#-3-open-the-project)
