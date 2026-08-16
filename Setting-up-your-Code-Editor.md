@@ -16,9 +16,9 @@ This guide will help you prepare your editor for contributing to **Narayana News
 
 You can use any code editor you are comfortable with. Here are some recommended options:
 
-#### 💻 VS Code / VSCodium
+#### 💻 VSCodium
 
-**Visual Studio Code (VS Code)** and **VSCodium** are powerful editors with excellent support for HTML, CSS, and JavaScript.
+**VSCodium** is a powerful editors with excellent support for HTML and CSS.
 
 - 🔵 **VS Code** — Microsoft's official build of Visual Studio Code.
 - 🟢 **VSCodium** — A community-driven build of VS Code with telemetry removed,Also it consumes less RAM and CPU then VS Code.  
@@ -38,7 +38,7 @@ Both provide features such as:
 - 🏷️ **Auto Rename Tag** — Automatically rename matching HTML tags
 - 🔍 **HTML CSS Support** — Better HTML/CSS suggestions
 
-> 💡 **Note:** You are not forced to use VS Code or VSCodium,but Note that it will make Syncing with the Repo a bit Easier
+> 💡 **Note:** If you use VS Code, replace it with VS Codium to just eliminate the possibility for AI's Slop Code. 
 
 ---
 
@@ -53,7 +53,8 @@ Recommended features:
 - ✅ Autocomplete
 - ✅ LSP support (optional)
 
-
+> 💡 **Note:** If you are using Neovim use Lazyvim with it for easy workflow.
+![Neovim look Flexing](url)
 ---
 
 #### 🪟 Other Editors
