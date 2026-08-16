@@ -54,7 +54,7 @@ Recommended features:
 - ✅ LSP support (optional)
 
 > 💡 **Note:** If you are using Neovim use Lazyvim with it for easy workflow.
-![Neovim look Flexing](url)
+![Neovim look Flexing](https://github.com/Everlinbr/Narayana-News/blob/a3fd974a1de0d17000f8324bbd0fb4f13b1030e5/Wiki-Assets/Neovim.png)
 ---
 
 #### 🪟 Other Editors
