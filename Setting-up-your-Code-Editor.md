@@ -1,5 +1,3 @@
-# It is still under Progress ⚠️  
-
 # 🛠️ Setting Up Your Code Editor
 
 A good code editor makes development easier by providing features like syntax highlighting, file management, and helpful tools.
@@ -11,7 +9,7 @@ This guide will help you prepare your editor for contributing to **Narayana News
 ## INDEX
 
 * [📌 Recommended Editors](https://github.com/Everlinbr/Narayana-News/wiki/_new#-recommended-editors)  
-* [🌐 Testing Your Changes]()
+* [🌐 Testing Your Changes](https://github.com/Everlinbr/Narayana-News/wiki/Setting-up-your-Code-Editor#-testing-your-changes)
 
 ### 📌 Recommended Editors
 
@@ -89,6 +87,7 @@ After editing the files:
 
 ---
 
-### 🚀 Ready to Code!
+# 🚀 You are Ready to Code!
 
-Your editor is now ready for contributing to **Narayana News**. 🎉
+Your editor is now ready for contributing to **Narayana News**. 🎉  
+                                                 ~Everlinbr
