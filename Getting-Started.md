@@ -99,4 +99,4 @@ To keep Narayana News organized and maintainable:
 * 📌 Follow the project's coding style and guidelines.
 # **_🎉 You're ready to contribute to Narayana News_**
 
-                                                                                                        **~Everlinbr**
+                                                        **~Everlinbr**
