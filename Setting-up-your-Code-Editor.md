@@ -10,7 +10,8 @@ This guide will help you prepare your editor for contributing to **Narayana News
 
 ## INDEX
 
-* [📌 Recommended Editors](https://github.com/Everlinbr/Narayana-News/wiki/_new#-recommended-editors)
+* [📌 Recommended Editors](https://github.com/Everlinbr/Narayana-News/wiki/_new#-recommended-editors)  
+* [🌐 Testing Your Changes]()
 
 ### 📌 Recommended Editors
 
@@ -85,12 +86,6 @@ After editing the files:
 
 1. Save your changes.
 2. Open `index.html` in your browser.
-
-For easier testing, you can use a local development server:
-
-```
-Right Click → Open with Live Server
-```
 
 ---
 
